@@ -1,0 +1,14 @@
+{
+  "appId": "com.earjap.mimiwa",
+  "appName": "耳轮日语",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#f7f4ee",
+    "webContentsDebuggingEnabled": false,
+    "keepRunning": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

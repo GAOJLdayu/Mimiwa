@@ -1,0 +1,31 @@
+# 依赖与临时产物
+__pycache__/
+*.pyc
+.venv/
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 全量母带直接随仓库分发（13,764 条 MP3，约 1.13 GB）。
+# 不启用 Git LFS：clone 下来就是真实文件，无需另装 git-lfs 即可直接播放。
+# 二进制声明见 .gitattributes。若觉得仓库偏大，可改为只留 App 用的 Opus 或自建 Releases 附件。
+
+# 预编译 APK：267.1 MB，超过 git 单文件 100 MiB 上限（Release 附件上限 2 GiB），正式分发走 GitHub Releases。
+# dist/ 只是本地副本，别 git add（否则 push 会被拒）。
+dist/*.apk
+dist/*.apk.sha256
+
+# 安卓工程：构建产物、依赖、工具链与私有密钥都不进仓库
+MobileAPP/app/node_modules/
+MobileAPP/app/www/
+MobileAPP/build/mobile_audio/
+MobileAPP/dist/
+MobileAPP/app/android/.gradle/
+MobileAPP/app/android/build/
+MobileAPP/app/android/app/build/
+MobileAPP/app/android/capacitor-cordova-android-plugins/
+MobileAPP/app/android/local.properties
+MobileAPP/app/android/keys/
+MobileAPP/app/android/keystore.properties
